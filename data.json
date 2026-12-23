@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-22 08:01",
-  "date": "2026-12-22",
+  "updated": "2026-12-23 08:01",
+  "date": "2026-12-23",
   "total": 20,
   "checked": 14,
   "blocked": 6,
-  "changed": 4
+  "changed": 5
  },
  "schools": [
   {
@@ -19,7 +19,7 @@
    "blocked": false,
    "changed": false,
    "pinned": true,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "開放日",
@@ -58,7 +58,7 @@
    "blocked": false,
    "changed": true,
    "pinned": true,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "申請",
@@ -89,7 +89,7 @@
    "blocked": false,
    "changed": false,
    "pinned": true,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": []
   },
   {
@@ -103,11 +103,15 @@
    "blocked": false,
    "changed": true,
    "pinned": true,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "簡介會",
      "9/2026 招收2027至2028年度小一新生 22/08/2026 2027/2028 小一入學簡介會 14/07/2026 2025/26升中派位結果 14/07/2026 夏日樂繽紛暑期班 Sparkling Fun Summer Learning C"
+    ],
+    [
+     "報名",
+     "8小一入學申請 詳見「2728小一新生簡介」附件，申請日期為2026年9月1日至10月31日。 小一報名連結： https://stlouisps.eclasscloud.com/eadmission 招收2026/27 小二至小五各級插班生 本校只剩餘少量"
     ],
     [
      "入學申請",
@@ -124,10 +128,6 @@
     [
      "申請",
      "SAINT LOUIS SCHOOL (Primary Section) 聖類斯中學(小學部) 入學申請 小一家課冊 網上繳交功課系統 EClass 最新消息 關於我們 辦學理念 學校設施 校歌 教師團隊 歷任校監和校長名單 學校刊物 防止性騷擾政策 學校處理"
-    ],
-    [
-     "面試",
-     "25/11/2026 校長的話 (11月) 20/11/2026 公布2027/2028小一第二輪面試名單 06/11/2026 公布2027/2028小一首輪面試時間 11/09/2026 招收2027至2028年度小一新生 22/08/2026 2027"
     ]
    ]
   },
@@ -142,7 +142,7 @@
    "blocked": false,
    "changed": false,
    "pinned": true,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "簡介會",
@@ -181,7 +181,7 @@
    "blocked": false,
    "changed": true,
    "pinned": false,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "開放日",
@@ -220,7 +220,7 @@
    "blocked": false,
    "changed": true,
    "pinned": false,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "開放日",
@@ -271,9 +271,9 @@
    "fees": 215380,
    "website": "https://dshk.edu.hk",
    "blocked": false,
-   "changed": false,
+   "changed": true,
    "pinned": false,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "admission",
@@ -296,7 +296,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "開放日",
@@ -363,7 +363,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "open house",
@@ -398,7 +398,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "open day",
@@ -457,7 +457,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "admission",
@@ -484,7 +484,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": []
   },
   {
@@ -512,7 +512,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-22",
+   "last_check": "2026-12-23",
    "hits": [
     [
      "簡介會",
