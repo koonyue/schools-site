@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-23 08:01",
-  "date": "2026-12-23",
+  "updated": "2026-12-24 08:01",
+  "date": "2026-12-24",
   "total": 20,
   "checked": 14,
   "blocked": 6,
-  "changed": 5
+  "changed": 6
  },
  "schools": [
   {
@@ -17,9 +17,9 @@
    "fees": 85700,
    "website": "https://www.spccps.edu.hk",
    "blocked": false,
-   "changed": false,
+   "changed": true,
    "pinned": true,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "開放日",
@@ -27,7 +27,7 @@
     ],
     [
      "報名",
-     "學申請 2027-28 小一入學申請 2026年9月2日 2027年度小一入學申請請按此觀看網上系統報名流程影片請按此 返回 地址: 香港黃竹坑南風徑11號 電話: (852) 2526 1882 傳真: (852) 2526 2133 電郵: spccps@"
+     "學申請 2027-28 小一入學申請 2026年9月2日 2027年度小一入學申請請按此觀看網上系統報名流程影片請按此 返回 地址: 香港黃竹坑南風徑11號 電話: (852) 2526 1882 傳真: (852) 2526 2133 電郵: [email"
     ],
     [
      "入學申請",
@@ -58,7 +58,7 @@
    "blocked": false,
    "changed": true,
    "pinned": true,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "申請",
@@ -89,7 +89,7 @@
    "blocked": false,
    "changed": false,
    "pinned": true,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": []
   },
   {
@@ -103,7 +103,7 @@
    "blocked": false,
    "changed": true,
    "pinned": true,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "簡介會",
@@ -140,9 +140,9 @@
    "fees": 58190,
    "website": "https://www.dbspd.edu.hk",
    "blocked": false,
-   "changed": false,
+   "changed": true,
    "pinned": true,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "簡介會",
@@ -151,6 +151,10 @@
     [
      "報名",
      "remission 本校亦設有獎學金，獎勵學科成績優異或在體育、音樂、藝術等方面有出色表現的學生。 報名辦法： 家長可於 2026 年 8 月 29 日上午 9:00 至 2026 年 9 月 4 日下午 5:00 期間在本校網頁內網上報名。 ( 本校只接受網"
+    ],
+    [
+     "入學申請",
+     "! 本校已於 12 月 22 日透過電郵通知參加第二輪面試考生家長有關 2027-2028 年度小一入學申請結果。如家長在 12 月 24 日仍未收到通知，請於辦公時間致電 31594200 與本校職員聯絡 (9:00a.m.-3:00p.m.) 。謝謝 !"
     ],
     [
      "入學",
@@ -162,11 +166,7 @@
     ],
     [
      "申請",
-     "e 2027-2028 school year are closed. 2027-2028 年度小一申請已經截止。 ©2023 Diocesan Boys' School Primary Division\nG.1 Admission 小一入學資訊 | Dioc"
-    ],
-    [
-     "面試",
-     "本校於昨天11月9 日(星期一)上午已透過電郵通知各考生家長有關2027-2028年度小一入學第一輪面試結果。如家長未能收到有關通知，請於辦公時間內(上午9時至下午4時) 與校務處聯絡。謝謝！ Applications for Admission to Gra"
+     "本校已於 12 月 22 日透過電郵通知參加第二輪面試考生家長有關 2027-2028 年度小一入學申請結果。如家長在 12 月 24 日仍未收到通知，請於辦公時間致電 31594200 與本校職員聯絡 (9:00a.m.-3:00p.m.) 。謝謝 ! ©2"
     ]
    ]
   },
@@ -181,7 +181,7 @@
    "blocked": false,
    "changed": true,
    "pinned": false,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "開放日",
@@ -218,9 +218,9 @@
    "fees": 17640,
    "website": "https://www.honwah.edu.hk",
    "blocked": false,
-   "changed": true,
+   "changed": false,
    "pinned": false,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "開放日",
@@ -271,9 +271,9 @@
    "fees": 215380,
    "website": "https://dshk.edu.hk",
    "blocked": false,
-   "changed": true,
+   "changed": false,
    "pinned": false,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "admission",
@@ -294,13 +294,13 @@
    "fees": 198000,
    "website": "https://www.hanacademy.edu.hk",
    "blocked": false,
-   "changed": false,
+   "changed": true,
    "pinned": false,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "開放日",
-     "傑出的領袖能力 和社區服務精神 過往消息 漢鼎辯論隊榮獲港深盃亞軍 2026-11-29 2026開放日：水果DNA提取實驗 2026-11-28 2026開放日：校園樂隊演出 2026-11-28 2026開放日：校友圓桌會議 2026-11-28 倫敦大"
+     "與南區寒冬送暖大行動 2026-12-10 漢鼎辯論隊榮獲港深盃亞軍 2026-11-29 2026開放日：水果DNA提取實驗 2026-11-28 2026開放日：校園樂隊演出 2026-11-28 2026開放日：校友圓桌會議 2026-11-28 倫敦大"
     ],
     [
      "招生",
@@ -363,7 +363,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "open house",
@@ -398,7 +398,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "open day",
@@ -457,7 +457,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "admission",
@@ -484,7 +484,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": []
   },
   {
@@ -512,7 +512,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-23",
+   "last_check": "2026-12-24",
    "hits": [
     [
      "簡介會",
