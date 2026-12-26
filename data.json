@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-25 08:01",
-  "date": "2026-12-25",
+  "updated": "2026-12-26 08:00",
+  "date": "2026-12-26",
   "total": 20,
   "checked": 13,
   "blocked": 7,
-  "changed": 6
+  "changed": 2
  },
  "schools": [
   {
@@ -19,7 +19,7 @@
    "blocked": false,
    "changed": false,
    "pinned": true,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "開放日",
@@ -58,7 +58,7 @@
    "blocked": false,
    "changed": true,
    "pinned": true,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "申請",
@@ -89,7 +89,7 @@
    "blocked": false,
    "changed": false,
    "pinned": true,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": []
   },
   {
@@ -115,9 +115,9 @@
    "fees": 58190,
    "website": "https://www.dbspd.edu.hk",
    "blocked": false,
-   "changed": true,
+   "changed": false,
    "pinned": true,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "簡介會",
@@ -154,9 +154,9 @@
    "fees": 41630,
    "website": "https://www.hkugaps.edu.hk",
    "blocked": false,
-   "changed": true,
+   "changed": false,
    "pinned": false,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "開放日",
@@ -193,9 +193,9 @@
    "fees": 17640,
    "website": "https://www.honwah.edu.hk",
    "blocked": false,
-   "changed": true,
+   "changed": false,
    "pinned": false,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "開放日",
@@ -248,7 +248,7 @@
    "blocked": false,
    "changed": true,
    "pinned": false,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "admission",
@@ -271,7 +271,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "開放日",
@@ -338,7 +338,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "open house",
@@ -371,9 +371,9 @@
    "fees": 148800,
    "website": "https://yca.edu.hk",
    "blocked": false,
-   "changed": true,
+   "changed": false,
    "pinned": false,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "open day",
@@ -432,7 +432,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "admission",
@@ -459,7 +459,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": []
   },
   {
@@ -487,7 +487,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-25",
+   "last_check": "2026-12-26",
    "hits": [
     [
      "簡介會",
