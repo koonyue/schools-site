@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-31 08:01",
-  "date": "2026-12-31",
+  "updated": "2027-01-01 08:01",
+  "date": "2027-01-01",
   "total": 20,
   "checked": 13,
   "blocked": 7,
-  "changed": 2
+  "changed": 4
  },
  "schools": [
   {
@@ -19,7 +19,7 @@
    "blocked": false,
    "changed": false,
    "pinned": true,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "開放日",
@@ -58,7 +58,7 @@
    "blocked": false,
    "changed": true,
    "pinned": true,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "申請",
@@ -89,7 +89,7 @@
    "blocked": false,
    "changed": false,
    "pinned": true,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": []
   },
   {
@@ -117,7 +117,7 @@
    "blocked": false,
    "changed": false,
    "pinned": true,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "簡介會",
@@ -156,7 +156,7 @@
    "blocked": false,
    "changed": true,
    "pinned": false,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "開放日",
@@ -193,9 +193,9 @@
    "fees": 17640,
    "website": "https://www.honwah.edu.hk",
    "blocked": false,
-   "changed": false,
+   "changed": true,
    "pinned": false,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "開放日",
@@ -248,7 +248,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "admission",
@@ -271,7 +271,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "開放日",
@@ -336,9 +336,9 @@
    "fees": 157500,
    "website": "https://aiprimary.hk",
    "blocked": false,
-   "changed": false,
+   "changed": true,
    "pinned": false,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "open house",
@@ -373,7 +373,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "admission",
@@ -428,7 +428,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "admission",
@@ -455,7 +455,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": []
   },
   {
@@ -483,7 +483,7 @@
    "blocked": false,
    "changed": false,
    "pinned": false,
-   "last_check": "2026-12-31",
+   "last_check": "2027-01-01",
    "hits": [
     [
      "簡介會",
